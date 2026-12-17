@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="./images/logo_remove.png">
+  <title>All Projects - Rawan Bahaa</title>
+  <link rel="stylesheet" href="css/style.css" />
+<script>window.addEventListener("load",function(){document.title="H:"+document.documentElement.scrollHeight});</script>
+</head>
+
+<body class="dark-mode">
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">Rawan Bahaa</a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html#about" class="nav-link">About</a></li>
+      <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+      <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+      <li><a href="index.html#journey" class="nav-link">Training</a></li>
+      <li><a href="index.html#competitions" class="nav-link">Competitions</a></li>
+      <li><a href="index.html#certificates" class="nav-link">Certificates</a></li>
+      <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      <li>
+        <button class="theme-toggle" id="themeToggle">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </li>
+    </ul>
+    <button class="mobile-toggle" id="mobileToggle">☰</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="projects-section" id="projects">
+    <div class="section-header">
+      <h2 class="section-title">All Projects</h2>
+      <p class="section-subtitle">Everything I have built so far: systems, apps and practice builds</p>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/medicare.jpg" alt="MediCare Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">MediCare</h3>
+          <p class="project-description">
+            Clinic and appointment booking platform, built as the DEPI graduation project with team HRV. I built the weekly doctor-schedule module end to end (working hours, slot duration and time off), plus the admin reports and statistics screens and the patient dashboard.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">ASP.NET Core</span>
+            <span class="tech-tag">.NET 10</span>
+            <span class="tech-tag">EF Core</span>
+            <span class="tech-tag">SQL Server</span>
+            <span class="tech-tag">JWT</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://github.com/MostafaMo17/Grad_DEPI" class="btn btn-secondary">
+              <span>💻</span> Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/smart-health-care.jpg" alt="SMART Health Care Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">SMART Health Care</h3>
+          <p class="project-description">
+            Patient-facing health platform built with a six-person team in the DEPI Angular track: specialities, doctor cards, articles, and patient and admin dashboards, with routing, services and reactive forms.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Angular</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Bootstrap</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://github.com/Rawanbahaa142/SMART_Health_Care-DEPI-" class="btn btn-secondary">
+              <span>💻</span> Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/churn.jpg" alt="Customer Churn Prediction Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Customer Churn Prediction</h3>
+          <p class="project-description">
+            End-to-end ML pipeline on a telecom customer dataset: cleaned and encoded the data, trained and compared several classifiers, then served the best one behind a FastAPI endpoint that returns a live churn probability.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">scikit-learn</span>
+            <span class="tech-tag">FastAPI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/fixly.jpg" alt="Fixly_AI Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Fixly_AI</h3>
+          <p class="project-description">
+            AI issue-reporting web app: a user describes a fault in plain language and the app classifies it and returns recommended solutions. Top 10 teams in a competitive 4-day IEEE hackathon.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Angular</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">REST APIs</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/pharonia.jpg" alt="Pharonia Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Pharonia</h3>
+          <p class="project-description">
+            Angular storefront that loads product data from a REST API and renders it with reusable components.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Angular</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">REST APIs</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/lms.jpg" alt="Learning Platform (LMS) Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Learning Platform (LMS)</h3>
+          <p class="project-description">
+            Team-built learning platform for courses, users and educational content; I built the responsive dashboards and connected them to the API. University training field project.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Angular</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">REST APIs</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/procureflow.jpg" alt="ProcureFlow Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">ProcureFlow</h3>
+          <p class="project-description">
+            .NET Web API for procurement: products, suppliers and purchase orders on EF Core with migrations. Still in progress.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">.NET</span>
+            <span class="tech-tag">EF Core</span>
+            <span class="tech-tag">SQL Server</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://github.com/Rawanbahaa142/ProcureFlow.API" class="btn btn-secondary">
+              <span>💻</span> Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/foodhub.jpg" alt="FoodHUB Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">FoodHUB</h3>
+          <p class="project-description">
+            .NET MVC and API for restaurants and categories, with an admin area and an action-logging filter. Still in progress.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">.NET MVC</span>
+            <span class="tech-tag">EF Core</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://github.com/Rawanbahaa142/FoodHUB.API" class="btn btn-secondary">
+              <span>💻</span> Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/brewly.jpg" alt="brewly Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">brewly</h3>
+          <p class="project-description">
+            Flutter coffee-shop app with home, product details, cart and favourites screens, built with a teammate.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Flutter</span>
+            <span class="tech-tag">Dart</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://github.com/Mayar-Abdelrahim/brewly" class="btn btn-secondary">
+              <span>💻</span> Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/api.jpg" alt="API Products Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">API Products</h3>
+          <p class="project-description">
+            Angular app over the Platzi Fake Store API: product list and details, category filtering, loading and error states.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Angular</span>
+            <span class="tech-tag">RxJS</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://github.com/Rawanbahaa142/API_Products" class="btn btn-secondary">
+              <span>💻</span> Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/restaurant-Bx0joARO.jpg" alt="Restaurant Management System">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Restaurant Management System</h3>
+          <p class="project-description">
+            Our team developed a dynamic Restaurant Website that showcases a variety of food and drink options. The
+            project integrates real APIs to fetch and display menu data, allowing users to explore dishes interactively.
+            We used JavaScript to handle data fetching, DOM manipulation, and user interactions, ensuring a smooth and
+            responsive browsing experience.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Responsive Design</span>
+            <span class="tech-tag">REST APIs</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://restaurant-7k1l.vercel.app/" class="btn btn-primary">
+              <span>🔗</span> Live Demo
+            </a>
+            <a href="https://github.com/Rawanbahaa142/Resturant" class="btn btn-secondary">
+              <span>💻</span> Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Paw's -->
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/paw's.PNG" alt="Paw's Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Paw's</h3>
+          <p class="project-description">
+            Paw's is a responsive multi-section site for a pet shop, built with HTML, CSS and media
+            queries. I laid out the sections with flexbox and grid and made them reflow from desktop down to
+            mobile, then published it on GitHub Pages as part of my DEPI frontend track.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">Responsive Design</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://rawanbahaa142.github.io/Paw-s_Templete/" class="btn btn-primary">
+              <span>🔗</span> Live Demo
+            </a>
+            <a href="https://github.com/Rawanbahaa142/Paw-s_Templete?tab=readme-ov-file" class="btn btn-secondary">
+              <span>💻</span> Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/eco_website - Copy.PNG" alt="Dashboard Project">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">EcoSculpt</h3>
+          <p class="project-description">
+            EcoSculpt is a landing page for a landscaping and gardening service, built by turning a Figma design into HTML and CSS. I worked through it section by section, matching the design's spacing and type and making it hold together on smaller screens. It was one of the frontend exercises in my DEPI track, and it is live on GitHub Pages.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">Bootstrap</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://rawanbahaa142.github.io/EcoSculpt_Website/" class="btn btn-primary">
+              <span>🔗</span> Live Demo
+            </a>
+            <a href="https://github.com/Rawanbahaa142/EcoSculpt_Website" class="btn btn-secondary">
+              <span>💻</span> Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="./images/world_Templete.PNG" alt="Task Manager">
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">World Templete</h3>
+          <p class="project-description">
+            World Templete is a multi-section page I built to practise CSS animation and responsive layout, with no JavaScript at all. Sections move with keyframes and transitions, and the layout reflows from desktop to tablet to mobile using flexbox and media queries. It was one of the exercises in my DEPI frontend track, and it is live on GitHub Pages.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">Bootstrap</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://rawanbahaa142.github.io/World_Templete/" class="btn btn-primary">
+              <span>🔗</span> Live Demo
+            </a>
+            <a href="https://github.com/Rawanbahaa142/World_Templete" class="btn btn-secondary">
+              <span>💻</span> Code
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="projects-cta">
+      <a href="index.html" class="btn btn-secondary">← Back to home</a>
+    </div>
+  </section>
+  <section class="journey-section">
+    <div class="section-header">
+      <h2 class="section-title" id="journey">Experience & Training</h2>
+      <p class="section-subtitle">Continuous learning and professional growth in frontend development</p>
+    </div>
+
+    <h3 class="subsection-title">Professional Journey</h3>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="experience-title">Frontend Development Angular & Node.js</h3>
+          <p class="organization">Digital Egypt Pioneers Initiative • Angular track, completed 2025</p>
+          <p class="experience-desc">Learning Angular, TypeScript, and building web applications.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="experience-title">Web Development using .NET</h3>
+          <p class="organization">Information Technology Institute (ITI) • Summer course, July – August 2025</p>
+          <p class="experience-desc">182 hours: C# Essentials, ASP.NET Core, JavaScript Essentials, database fundamentals, Bootstrap 5, Angular and responsive web design.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="experience-title">Full-Stack .NET Track</h3>
+          <p class="organization">Digital Egypt Pioneers Initiative • 2026 – Present</p>
+          <p class="experience-desc">ASP.NET Core, EF Core and SQL Server: building APIs and MVC applications, including FoodHub and ProcureFlow.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="experience-title">Huawei AI Training</h3>
+          <p class="organization">Huawei • Ongoing, 2025</p>
+          <p class="experience-desc">Learning Python for AI, ML basics, and building AI mini-projects.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="experience-title">Support Community Bootcamp</h3>
+          <p class="organization">Support Community • 2024</p>
+          <p class="experience-desc">Frontend Development Track - Comprehensive Angular and web development training.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="experience-title">Python Basics</h3>
+          <p class="organization">Dandara Creativity Center • 2023</p>
+          <p class="experience-desc">Foundation course in Python programming and software development principles.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="subsection-title" id="competitions">Competitions & Achievements</h3>
+
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <div class="achievement-icon">🏆</div>
+        <h3 class="achievement-title">ECPC 2024</h3>
+        <p class="achievement-desc">Qualified & Participated in Egyptian Collegiate Programming Contest</p>
+        <span class="achievement-tag">Team Competition</span>
+        <a href="https://drive.google.com/file/d/1facNmpgTkv_JNDrRu0Vc0tRn9sZIMJIL/view?usp=sharing" target="_blank"
+          class="btn btn-secondary">
+          View Certificate
+        </a>
+      </div>
+
+      <div class="achievement-card">
+        <div class="achievement-icon">💻</div>
+        <h3 class="achievement-title">Codeforces</h3>
+        <p class="achievement-desc">Active competitive programmer with consistent problem-solving practice</p>
+        <span class="achievement-tag">350+ Problems Solved</span>
+        <a href="https://codeforces.com/profile/3naba_B14" target="_blank" class="btn btn-secondary">
+          View Profile
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

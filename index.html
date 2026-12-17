@@ -21,6 +21,7 @@
       <li><a href="#projects" class="nav-link">Projects</a></li>
       <li><a href="#journey" class="nav-link">Training</a></li>
       <li><a href="#competitions" class="nav-link">Competitions</a></li>
+      <li><a href="#certificates" class="nav-link">Certificates</a></li>
       <li><a href="#contact" class="nav-link">Contact</a></li>
       <li>
         <button class="theme-toggle" id="themeToggle">
@@ -47,10 +48,10 @@
         experience. My goal is to craft seamless digital experiences that make
         an impact.
       </p>
-      <button class="btn"
-        onclick="window.location.href='https://drive.google.com/drive/u/0/folders/1rnsJaHRMKWLXDTlJlYCI0ZHAWf6XwNBp'">
+      <a class="btn" href="./Rawan_Bahaa_Hamed_CV.pdf" download="Rawan_Bahaa_Hamed_CV.pdf"
+        style="display:inline-block;text-decoration:none;">
         DOWNLOAD CV
-      </button>
+      </a>
     </div>
 
     <div class="hero-image">
@@ -228,7 +229,7 @@
     <div class="projects-grid">
       <div class="project-card">
         <div class="project-image">
-          <img src="./images/restaurant-Bx0joARO.jpg" alt="Pharonia Project">
+          <img src="./images/restaurant-Bx0joARO.jpg" alt="Restaurant Management System">
         </div>
         <div class="project-content">
           <h3 class="project-title">Restaurant Management System</h3>
@@ -262,15 +263,14 @@
         <div class="project-content">
           <h3 class="project-title">Paw's</h3>
           <p class="project-description">
-            Paw's is a responsive website that showcases a variety of food and drink options. The project
-            integrates real APIs to fetch and display menu data, allowing users to explore dishes interactively.
-            We used JavaScript to handle data fetching, DOM manipulation, and user interactions, ensuring a smooth and
-            responsive browsing experience.
+            Paw's is a responsive multi-section site for a pet shop, built with HTML, CSS and media
+            queries. I laid out the sections with flexbox and grid and made them reflow from desktop down to
+            mobile, then published it on GitHub Pages as part of my DEPI frontend track.
           </p>
           <div class="tech-stack">
             <span class="tech-tag">HTML</span>
             <span class="tech-tag">CSS</span>
-            <span class="tech-tag">Bootstrap</span>
+            <span class="tech-tag">Responsive Design</span>
           </div>
           <div class="project-buttons">
             <a href="https://rawanbahaa142.github.io/Paw-s_Templete/" class="btn btn-primary">
@@ -291,10 +291,7 @@
         <div class="project-content">
           <h3 class="project-title">EcoSculpt</h3>
           <p class="project-description">
-            EcoSculpt is a responsive website that showcases a variety of food and drink options. The project
-            integrates real APIs to fetch and display menu data, allowing users to explore dishes interactively.
-            We used JavaScript to handle data fetching, DOM manipulation, and user interactions, ensuring a smooth and
-            responsive browsing experience.
+            EcoSculpt is a landing page for a landscaping and gardening service, built by turning a Figma design into HTML and CSS. I worked through it section by section, matching the design's spacing and type and making it hold together on smaller screens. It was one of the frontend exercises in my DEPI track, and it is live on GitHub Pages.
           </p>
           <div class="tech-stack">
             <span class="tech-tag">HTML</span>
@@ -319,10 +316,7 @@
         <div class="project-content">
           <h3 class="project-title">World Templete</h3>
           <p class="project-description">
-            World Templete is a responsive website that showcases a variety of food and drink options. The project
-            integrates real APIs to fetch and display menu data, allowing users to explore dishes interactively.
-            We used JavaScript to handle data fetching, DOM manipulation, and user interactions, ensuring a smooth and
-            responsive browsing experience.
+            World Templete is a multi-section page I built to practise CSS animation and responsive layout, with no JavaScript at all. Sections move with keyframes and transitions, and the layout reflows from desktop to tablet to mobile using flexbox and media queries. It was one of the exercises in my DEPI frontend track, and it is live on GitHub Pages.
           </p>
           <div class="tech-stack">
             <span class="tech-tag">HTML</span>
@@ -340,9 +334,12 @@
         </div>
       </div>
     </div>
+    <div class="projects-cta">
+      <a href="projects.html" class="btn btn-primary">View all projects</a>
+    </div>
   </section>
 
-  <section class="journey-section">
+  <section class="journey-section" id="training">
     <div class="section-header">
       <h2 class="section-title" id="journey">Experience & Training</h2>
       <p class="section-subtitle">Continuous learning and professional growth in frontend development</p>
@@ -355,8 +352,26 @@
         <div class="timeline-dot"></div>
         <div class="timeline-content">
           <h3 class="experience-title">Frontend Development Angular & Node.js</h3>
-          <p class="organization">Digital Egypt Pioneers Initiative • Ongoing, 2025</p>
+          <p class="organization">Digital Egypt Pioneers Initiative • Angular track, completed 2025</p>
           <p class="experience-desc">Learning Angular, TypeScript, and building web applications.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="experience-title">Web Development using .NET</h3>
+          <p class="organization">Information Technology Institute (ITI) • Summer course, July – August 2025</p>
+          <p class="experience-desc">182 hours: C# Essentials, ASP.NET Core, JavaScript Essentials, database fundamentals, Bootstrap 5, Angular and responsive web design.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="experience-title">Full-Stack .NET Track</h3>
+          <p class="organization">Digital Egypt Pioneers Initiative • 2026 – Present</p>
+          <p class="experience-desc">ASP.NET Core, EF Core and SQL Server: building APIs and MVC applications, including FoodHub and ProcureFlow.</p>
         </div>
       </div>
 
@@ -412,6 +427,52 @@
           View Profile
         </a>
       </div>
+    </div>
+  </section>
+
+
+  <section class="journey-section certificates-section" id="certificates">
+    <div class="section-header">
+      <h2 class="section-title">Certificates</h2>
+      <p class="section-subtitle">Courses and programmes I have completed, with the issuer and the year</p>
+    </div>
+
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <div class="achievement-icon">🎓</div>
+        <h3 class="achievement-title">Web Development using .NET — ITI</h3>
+        <p class="achievement-desc">Information Technology Institute, Egypt. Summer course, 8 July – 19 August 2025, 182 hours: C# Essentials 44h, ASP.NET Core 34h, JavaScript Essentials 44h, Database Fundamentals using MS Access 24h, Bootstrap 5 16h, Introduction to Angular 16h, Responsive Web Design using HTML5 4h.</p>
+        <span class="achievement-tag">ITI · Summer 2025 · 182 hours</span>
+      </div>
+
+      <div class="achievement-card">
+        <div class="achievement-icon">🎓</div>
+        <h3 class="achievement-title">DEPI — Angular Front-End Track</h3>
+        <p class="achievement-desc">Digital Egypt Pioneers Initiative, Ministry of Communications and IT. Angular and TypeScript track, Round 5.</p>
+        <span class="achievement-tag">MCIT · 2025</span>
+      </div>
+
+      <div class="achievement-card">
+        <div class="achievement-icon">💻</div>
+        <h3 class="achievement-title">DEPI — Full-Stack .NET Track</h3>
+        <p class="achievement-desc">Same programme, .NET track: ASP.NET Core, EF Core and SQL Server, building APIs and MVC applications.</p>
+        <span class="achievement-tag">MCIT · 2026 – present</span>
+      </div>
+
+      <div class="achievement-card">
+        <div class="achievement-icon">📊</div>
+        <h3 class="achievement-title">AI Fundamentals — Huawei & NTI</h3>
+        <p class="achievement-desc">Python for AI, machine learning basics and dataset analysis.</p>
+        <span class="achievement-tag">Huawei & NTI · 2025</span>
+      </div>
+
+      <div class="achievement-card">
+        <div class="achievement-icon">🎓</div>
+        <h3 class="achievement-title">AI Literacy</h3>
+        <p class="achievement-desc">AI literacy coursework and assessment on the national AI literacy platform.</p>
+        <span class="achievement-tag">aiempower.gov.eg · 2026</span>
+      </div>
+
     </div>
   </section>
 
